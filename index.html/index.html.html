@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css" />
+          <title>
+            steam
+          </title>
+          <style>
+
+    .produto {
+      margin: 10px 0;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 400px;
+    }
+
+    .preco {
+      font-weight: bold;
+      color: green;
+      margin-left: 10px;
+    }
+
+    .botao {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background: #45a049;
+    }
+
+    #carrinho {
+      margin-top: 20px;
+      padding: 10px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      max-width: 400px;
+    }
+
+    #carrinho h2 {
+      margin: 0 0 10px 0;
+    }
+
+    .item-carrinho {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 5px 0;
+    }
+
+    .remover {
+      background: red;
+      color: white;
+      border: none;
+      padding: 3px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .remover:hover {
+      background: darkred;
+    }
+    html {
+    background-color: rgb(238, 245, 244);
+}
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.nav li {
+    display: inline;
+}
+.nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.nav a:hover {
+    background-color: tgba(255, 255, 255 .3);
+}
+.main-nav {
+    text-align: center;
+    font-size: xx-large;
+    font-weight: lighter;
+    border-bottom: 1px solid rgb(255, 255, 255);
+}
+.main-nav li {
+    padding: 0 5%;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+}
+.nav ul {
+    margin: 0;
+}
+.main_header {
+    background-image: url(imagem/céu-ensolarado-9913422.webp);
+    background-size: cover;
+    padding-bottom: 20px;
+} /* nome da marca*/
+.nome-da-marca {
+    text-align: center;
+    margin: 0;
+    font-size: 4cm;
+    font-family: sans-serif;
+      background-image: linear-gradient(to bottom, rgb(255, 238, 0), rgb(255, 145, 0), rgb(255, 0, 0));
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: black;
+}
+.button {
+    font-family: sans-serif;
+    font-size: large;
+    font-display:  auto;
+}
+.h2 {
+    font-family: sans-serif;
+    font-size: 50px;
+    text-align: center;
+      background-image: linear-gradient(to bottom, rgb(255, 0, 0), rgb(126, 14, 14), rgb(0, 0, 0));
+  
+  /* Segundo passo: apagar do fundo tudo que não estiver imediatamente atrás de texto */
+  background-clip: text;
+  -webkit-background-clip: text; /* Alguns navegadores precisam do prefixo */
+  -webkit-text-fill-color: transparent;
+  color: black;
+}
+.div-botao {
+    text-align: center;
+    font-size: large;
+    color: whitesmoke;
+}
+.botaos {
+    padding: 20px 100px;
+    background-color: transparent;
+    border: 0;
+    font-size: 40px;
+    font-family: sans-serif;
+      background-image: linear-gradient(to bottom, rgb(255, 0, 0), rgb(128, 0, 0), rgb(32, 36, 0));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: black;
+  cursor: pointer;
+}
+.classe-div {
+    text-align:bottom;
+    text-align: center;
+    color: black;
+    font-family: sans-serif;
+    font-size: large;
+
+}
+.renan {
+text-align: center;
+text-align: bottom;
+font-size: small;
+color: black;
+font-family: sans-serif;
+} 
+/* sobre */
+.inicio{
+    text-align: center;
+    background-image: url(imagem/céu-ensolarado-9913422.webp);
+    background-size: cover;
+    font-size: xx-large;
+    font-weight: lighter;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    text-decoration: none;
+}
+.class-li {
+    display: inline;
+    font-size: 30px;
+    margin: 0 5%;
+    text-decoration: none;
+
+}
+.class-h2 {
+    text-align: center;
+    font-size: 40px;
+    color: black;
+    font-family: sans-serif;
+}html{
+    background-image: url();
+    background-size: cover;
+}
+.redes-sociais {
+    text-align: bottom;
+    text-align: left;
+    font-family: "Archivo Black";
+    font-size: 20px;
+
+}
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.botao {
+    cursor: pointer;
+}
+.espaço {
+    color: rgba(240, 248, 255, 0);
+    font-size: 10px;
+}
+.produtos{
+    text-align: center;
+}
+.p {
+    text-align: center;
+    font-size: large;
+}
+ </style>
+    </head>
+    <body>
+        <header class="main_header">
+            <nav class="nav main-nav">
+
+            </nav>
+         <section>
+            <div>
+                <h1 class="nome-da-marca  nome-da-marca-largo">Tech Solar</h1>
+                <h2 class="h2">
+                    Sempre pensando em você
+                </h2>
+            </div> 
+        </section>
+            
+            <br>
+            <a href="https://www.youtube.com/watch?v=7mKiK2diOiQ" target="_blank">
+                <div class="div-botao">
+                <button class="botaos"  type="button"><h2>VeJa o nosso comercial</h2></button> 
+                </div>
+                </a>
+
+        </header>
+        <section>
+            <div>
+                <h1 class="classe-div">
+                    tech solar corporation
+                </h1>
+                <h1 class="renan">
+                    pensado e programado por: Renan :D
+                </h1>
+                <h2 class="renan">trabalho de steam</h2>
+
+            </div>
+            
+        </section>
+         <section>
+            <header class="main_header">
+                 <nav class="nav main-nav">
+                    <ul>
+
+                    </ul>
+                 </nav>
+
+            </header>
+                             <h2 class="class-h2">Sobre</h2>
+            
+            <p class="p">Na Tech Solar, acreditamos que a tecnologia deve estar a serviço das pessoas e do planeta. Nosso objetivo é tornar soluções sustentáveis mais acessíveis, levando a energia solar para o dia a dia de forma prática, eficiente e econômica.
+
+Trabalhamos para transformar a forma como você consome energia, oferecendo produtos inovadores que unem sustentabilidade, economia e tecnologia. Assim, ajudamos a reduzir custos e, ao mesmo tempo, contribuímos para um futuro mais limpo e consciente.
+
+Com a Tech Solar, você não apenas economiza, mas também faz parte de uma mudança positiva para o mundo.
+            </p>
+        </section>
+        <footer>
+            <h3 class="redes-sociais">redes sociais</h3>
+            <ul>
+                <li>
+                    <a href="https://www.youtube.com/@bacon_tutorial-xd" target="_blank"><span>youtube</span><img src="imagem/Captura de tela 2025-09-02 214827.png">
+                </a>  
+                </li>
+            </ul>
+        </footer>
+                <header>
+        <section>
+            <h2 class="produtos">Produtos Tech Solar</h2>
+        </section>
+ <div class="produto">
+    <strong>Janela Solar</strong>
+    <span class="preco">2000R$</span>
+    <button class="botao" onclick="adicionarCarrinho('Janela Solar', 2000)">Comprar</button>
+  </div>
+
+  <div class="produto">
+    <strong>Sistema de resfriamento</strong>
+    <span class="preco">400R$</span>
+    <button class="botao" onclick="adicionarCarrinho('Sistema de resfriamento', 400)">Comprar</button>
+  </div>
+
+
+
+
+  <!-- Carrinho -->
+  <div id="carrinho">
+    <h2>Carrinho</h2>
+    <div id="lista-carrinho"></div>
+    <p><strong>Total:</strong> <span id="total">0</span> R$</p> <p><button class="botao">Comprar</button></p>
+  </div>
+
+  <script>
+    let total = 0;
+
+    function adicionarCarrinho(nome, preco) {
+      const lista = document.getElementById("lista-carrinho");
+
+      // Criar container do item
+      const item = document.createElement("div");
+      item.classList.add("item-carrinho");
+
+      // Nome e preço
+      const texto = document.createElement("span");
+      texto.textContent = `${nome} - ${preco}R$`;
+
+      // Botão remover
+      const botaoRemover = document.createElement("button");
+      botaoRemover.textContent = "❌";
+      botaoRemover.classList.add("remover");
+
+      // Evento de remover
+      botaoRemover.onclick = function () {
+        lista.removeChild(item);
+        total -= preco;
+        document.getElementById("total").textContent = total;
+      };
+
+      // Montar item
+      item.appendChild(texto);
+      item.appendChild(botaoRemover);
+      lista.appendChild(item);
+
+      // Atualizar total
+      total += preco;
+      document.getElementById("total").textContent = total;
+    }
+  </script>
+
+
+        </header>
+        
+    </body>
+</html>
+
